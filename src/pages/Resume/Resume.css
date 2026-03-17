@@ -1,0 +1,83 @@
+.resume-section {
+  margin: 70px auto;
+  max-width: 1200px;
+  padding: 40px;
+}
+
+.title {
+  margin-bottom: 70px;
+  font-size: 42px;
+  color: #625f5f;
+  text-align: center;
+  position: relative;
+}
+
+.title::after {
+  content: "";
+  width: 120px;
+  height: 3px;
+  background: #3e3e3e;
+  display: block;
+  margin: 15px auto 0;
+  border-radius: 2px;
+}
+
+.resume-container {
+  display: flex;
+  justify-content: center;
+}
+
+.resume-card {
+  background: #f7f7f7;
+  border-radius: 20px;
+  padding: 60px 80px;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+  max-width: 500px;
+  width: 100%;
+}
+
+.resume-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+.resume-icon {
+  font-size: 60px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.resume-card h3 {
+  font-size: 22px;
+  color: #222;
+  margin-bottom: 12px;
+}
+
+.resume-card p {
+  font-size: 15px;
+  color: #666;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.download-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 36px;
+  background: #333;
+  color: #fff;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.download-btn:hover {
+  background: #777;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
